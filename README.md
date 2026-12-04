@@ -39,3 +39,8 @@
 - **Attack Surface:** Assessment focused primarily on active network reconnaissance and black-box web application exploitation rather than white-box static code analysis (SAST).
 
 
+![Docker Run Juice Shop](docker%20run%20juice%20shop%201.png)
+![Nmap Scan](nmap%20scan%202.png)
+![WhatWeb Scan](whatweb%20scan.png)
+![Nikto Scan](nikto%20scan.png)
+![Gobuster Scan](gobuster%20scan.png)
